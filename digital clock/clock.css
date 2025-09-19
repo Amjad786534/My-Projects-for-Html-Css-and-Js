@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(45deg, #08001f, #30197d);
+    position: relative;
+    color:#fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width:50vw;
+    height:30vh;
+    /* background-color: red; */
+    border-radius:10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* time ki higt and width iskay parent box ti total higth and width ka equal hogi */
+.time{
+    width:100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:rgba(235, 0, 255, 0.11);
+    backdrop-filter:blur(50px);
+    font-size:50px;
+    color:white;
+    gap:20px;
+    font-size:bold;
+    position: relative;
+}
+.box::before{
+    content:'';
+    width:180px;
+    height:180px;
+    background: #f41b75;
+    position: absolute;
+    left:25rem;
+    bottom:30rem;
+    border-radius:5px;
+}
+.box::after{
+    content:'';
+    width:180px;
+    height:180px;
+    background:#419aff;
+    position: absolute;
+    right:25rem;
+    top:30rem;
+    border-radius:50%;
+}
+.time span::after{
+    font-size: 10px;
+    position: absolute;
+    left:46.5%;
+}
+#hours::after{
+    content:"HOURS";
+    left:18rem;
+    top: 13rem;
+   
+}
+#minute::after{
+    content:"MINUTES";
+    top:13rem;
+    left:25rem;
+   
+}
+#second::after{
+    content:"SECONDS";
+    top:13rem;
+  left:34rem;
+}

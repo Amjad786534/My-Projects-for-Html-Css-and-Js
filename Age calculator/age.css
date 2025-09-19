@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    width:100vw;
+    height:100vh;
+    background:linear-gradient(135deg,#4203a9,#90bafc);
+    padding:5rem;
+}
+.container h1 {
+    font-size:40px;
+    color:#fff;
+}
+.container h1 span{
+    color: #ffff76;
+}
+.box{
+    padding:35px;
+    background: rgba(255,255,255, 0.3);
+    display:flex;
+    margin:40px 0;
+    max-width:22rem;
+    border-radius: 10px;
+}
+.box input{
+    width:15rem;
+    padding:20px;
+    height:3rem;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    
+}
+.box button{
+    padding:15px;
+    height:3rem;
+    margin-left:5px;
+    background:#ffff76;
+    color:#333;
+    cursor: pointer;
+    border-radius:5px;
+    font-weight:700;
+}
+#result{
+    color:#fff;
+}
